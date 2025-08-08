@@ -1,0 +1,18 @@
+#Alan Humberto Vega Millan 250169
+
+ineteres = 0 
+dfxm = 0
+dfxa = 0 
+
+
+di =float(input("\n Ingrese la cantidad de dinero que quiere invertir\n"))
+interes = di * 0.02
+dfxm = interes 
+dfxa = dfxm * 12 
+
+print ("\n_________________________________________________________________________________________________________________________\n")
+print (f"Su ganancia por mes es de {dfxm}")
+print (f"Su ganancia invertida al final del año es de {dfxa}")
+
+print ("\n_________________________________________________________________________________________________________________________\n")
+
